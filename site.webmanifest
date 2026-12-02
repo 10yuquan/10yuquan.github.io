@@ -1,0 +1,17 @@
+{
+  "name": "十yuquan",
+  "short_name": "十yuquan",
+  "lang": "zh-Hans",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e7dcc8",
+  "theme_color": "#e7dcc8",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
