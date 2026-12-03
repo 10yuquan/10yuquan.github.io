@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="notranslate" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十yuquan — me is me</title>
+  <meta name="description" content="十yuquan 的个人名片。10 念作「十」。yuquan Shi。me is me。">
+  <meta name="author" content="yuquan Shi">
+  <meta name="theme-color" content="#e7dcc8" id="theme-color">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
+  <meta name="google" content="notranslate">
+  <link rel="canonical" href="https://10yuquan.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:title" content="十yuquan — me is me">
+  <meta property="og:description" content="十yuquan 的个人名片。10 念作「十」。yuquan Shi。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://10yuquan.github.io/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://10yuquan.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="十yuquan 的名片，上面写着 me is me">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="十yuquan — me is me">
+  <meta name="twitter:description" content="十yuquan 的个人名片。10 念作「十」。">
+  <meta name="twitter:image" content="https://10yuquan.github.io/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        var q = new URLSearchParams(location.search).get("theme");
+        var saved = localStorage.getItem("theme");
+        if (q === "light" || q === "dark") theme = q;
+        else if (saved === "light" || saved === "dark") theme = saved;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.getElementById("theme-color");
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#12100e" : "#e7dcc8");
+    })();
+  </script>
+  <style>
+    html { background: #e7dcc8; }
+    html[data-theme="dark"] { background: #12100e; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "十yuquan",
+    "url": "https://10yuquan.github.io/",
+    "inLanguage": "zh-Hans",
+    "description": "十yuquan 的个人名片。me is me。",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "yuquan Shi",
+      "alternateName": ["十yuquan", "10yuquan"],
+      "url": "https://10yuquan.github.io/",
+      "sameAs": ["https://github.com/10yuquan"]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">跳到名片</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="wrap top__bar">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">10</span>
+        <span class="brand__name">十yuquan</span>
+      </a>
+      <nav class="nav" aria-label="页内">
+        <a href="#deck">附页</a>
+        <a href="#door">门牌</a>
+        <div class="theme" role="group" aria-label="纸色或墨色">
+          <button type="button" data-set-theme="light" aria-pressed="true" aria-label="纸色">纸</button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" aria-label="墨色">墨</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero wrap" id="top" aria-labelledby="lockup">
+      <article class="namecard">
+        <div class="namecard__head">
+          <p class="eyebrow"><span>名片</span> <span lang="en">/ NAME CARD</span></p>
+          <button type="button" class="seal" id="seal" aria-label="再盖一次章" title="再盖一次">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <defs>
+                <mask id="sealMask" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200">
+                  <rect width="200" height="200" fill="#fff"/>
+                  <path fill="#000" d="M64 66 H82 V118 H92 V136 H52 V118 H64 Z"/>
+                  <path fill="#000" fill-rule="evenodd" d="M104 100 a 24 32 0 1 0 48 0 a 24 32 0 1 0 -48 0 M116 100 a 12 18 0 1 1 24 0 a 12 18 0 1 1 -24 0"/>
+                </mask>
+              </defs>
+              <path fill="currentColor" mask="url(#sealMask)" d="M100 16 C148 10 182 42 186 98 C190 150 154 186 102 184 C50 186 16 152 18 100 C16 48 54 18 100 16 Z"/>
+              <ellipse cx="102" cy="100" rx="74" ry="72" fill="none" stroke="var(--knock)" stroke-width="2.4"/>
+            </svg>
+          </button>
+        </div>
+
+        <h1 class="lockup" id="lockup"><span class="lockup__ten">十</span><span class="lockup__rest">yuquan</span></h1>
+        <p class="tagline" lang="en">me is me</p>
+        <svg class="brush" viewBox="0 0 220 18" aria-hidden="true">
+          <path d="M3 11 C 28 4, 46 16, 78 9 S 130 3, 168 10 S 206 15, 217 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <p class="lede">一张摊开的名片。<span lang="en">Not a résumé.</span></p>
+
+        <footer class="namecard__foot">
+          <span>yuquan Shi</span>
+          <span class="namecard__since">自 <time datetime="2023-12-06">2023.12.06</time></span>
+        </footer>
+      </article>
+
+      <aside class="stub" aria-label="这张名片登记的内容">
+        <header class="stub__head">
+          <p class="stub__kicker">收据 <span lang="en">/ STUB</span></p>
+          <p class="stub__no" lang="en">NO.10</p>
+        </header>
+        <dl class="stub__list">
+          <div>
+            <dt>名</dt>
+            <dd>十yuquan</dd>
+          </div>
+          <div>
+            <dt>人</dt>
+            <dd>yuquan Shi</dd>
+          </div>
+          <div>
+            <dt>句</dt>
+            <dd lang="en">me is me</dd>
+          </div>
+          <div>
+            <dt>始</dt>
+            <dd><time datetime="2023-12-06">2023.12.06</time></dd>
+          </div>
+          <div>
+            <dt>号</dt>
+            <dd><a href="https://github.com/10yuquan" rel="me noopener noreferrer" target="_blank">@10yuquan<span class="visually-hidden">（新标签页）</span></a></dd>
+          </div>
+        </dl>
+        <p class="stub__end">盖章承认的，到此为止。</p>
+      </aside>
+    </section>
+
+    <section class="deck" id="deck" aria-labelledby="deck-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-head__idx" aria-hidden="true">附</p>
+          <div>
+            <h2 id="deck-title">附页</h2>
+            <p>从名片夹里滑出来的几张。同一句话，不同脾气。</p>
+          </div>
+        </header>
+
+        <div class="deck__grid">
+          <article class="slip slip--read">
+            <p class="kicker"><span>01</span> 读法</p>
+            <h3>别念 ten</h3>
+            <p>10 写在名字里，不负责计数。它是汉字「十」，印章里横一竖的那个。</p>
+            <p>所以正面写 <strong>十yuquan</strong>。字母不翻译，数字不装英文。</p>
+            <p class="slip__closer">同一个名字，不是另一块招牌。</p>
+          </article>
+
+          <article class="slip slip--voice">
+            <p class="kicker"><span>02</span> 出厂设置</p>
+            <p class="poster" lang="en">me is me</p>
+            <p class="slip__closer">仓库简介是这句，这页也是这句。再问，没有下半句。</p>
+          </article>
+
+          <article class="slip">
+            <p class="kicker"><span>03</span> 开张</p>
+            <h3 class="figure"><time datetime="2023-12-06">2023.12.06</time></h3>
+            <p>GitHub 账号从这天起算。角上印日期，不印履历。</p>
+          </article>
+
+          <article class="slip">
+            <p class="kicker"><span>04</span> 留白</p>
+            <h3>空白是留白</h3>
+            <p>职业、学校、城市、项目，这页都没排格子。不是漏印。这张纸只报名。</p>
+          </article>
+
+          <article class="slip">
+            <p class="kicker"><span>05</span> 章</p>
+            <h3>章里是 10</h3>
+            <p>全名 yuquan Shi 已经印在正面。红章不重复它，只把 10 圈起来，提醒你读「十」。</p>
+          </article>
+
+          <article class="ticket" id="door">
+            <div class="ticket__body">
+              <p class="kicker"><span>06</span> 门牌</p>
+              <h3>@10yuquan</h3>
+              <p>承认的门只有这一扇。推开是 GitHub。电话、邮箱、别的账号，这张票没印。</p>
+            </div>
+            <div class="ticket__holes" aria-hidden="true"></div>
+            <a class="ticket__go" href="https://github.com/10yuquan" rel="me noopener noreferrer" target="_blank">
+              <span class="visually-hidden">在新标签页打开 </span>
+              <span class="ticket__go-kicker" lang="en">OPEN</span>
+              <span class="ticket__go-title">推开这扇门</span>
+              <span class="ticket__go-url">github.com/10yuquan</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon__inner">
+      <span class="brand__mark" aria-hidden="true">10</span>
+      <p class="colophon__name">十yuquan</p>
+      <p>yuquan Shi</p>
+      <p class="colophon__tag" lang="en">me is me</p>
+      <p class="colophon__meta">
+        <span>10yuquan.github.io</span>
+        <a href="https://github.com/10yuquan" rel="me noopener noreferrer" target="_blank">@10yuquan<span class="visually-hidden">（新标签页）</span></a>
+      </p>
+    </div>
+  </footer>
+
+  <p class="visually-hidden" id="theme-status" aria-live="polite"></p>
+  <script src="js/site.js"></script>
+</body>
+</html>
